@@ -1,4 +1,4 @@
-# site-vitrine-inout# Site Vitrine IN/OUT
+# Site Vitrine IN/OUT
 
 Site web de présentation pour l'application IN/OUT - Gestion d'inspection de véhicules.
 
